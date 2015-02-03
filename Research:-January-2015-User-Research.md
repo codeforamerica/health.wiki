@@ -14,9 +14,52 @@ This research is ongoing, particularly in Q1 2015.
 Our research efforts were relatively independent and idiosyncratic, and as a result, so are our findings. Across the efforts though, users validated the perspective that pain and friction is largely clustered in the enrollment process, and few report acute pain using or managing their benefits.
 
 ### Balance
+[Raw Data](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/14Am0UUXrl6jY4H9ZgOnPBwcO0axomLJtnVuvzcyAISk/edit?usp=drive_web)
+
+#### Survey Questions
+
+##### On a scale of 1 to 5, how difficult or frustrating was applying for and getting your benefits?
+
+##### What was the most difficult or frustrating part of applying for or receiving your benefits?
+
+##### On a scale of 1 to 5, how difficult or frustrating is it to use and manage your benefits?
+
+##### What is the most difficult or frustrating part of using and managing your benefits?
+
 
 ### EBTNM
 [Raw data](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1-nu-E-cTeQLPVm1jLyOmsOODgb_qVTHWRPKo1YnQCH0/edit#gid=1567370572)
+
+#### Survey Questions
+
+- 8 of 17 users (47.06%) answered on mobile.
+- 12 of 17 users were in Southern California.
+- Our follow up (still in the field) is 
+
+
+| So what are you looking for today? | % of 17 |
+|-------------|--------|
+| Restaurants | 76.47% |
+| Retail | 52.94% |
+| No-Fee ATMs | 29.41% |
+| Farmer's Markets | 17.65% |
+| Both Rest & Retail | 46.15% |
+
+| How often are you looking for stores or restaurants accepting CalFresh? | % of 17 |
+|-------------|--------|
+| All the time + Somewhat often | 88.24% |
+
+| What are the most difficult or frustrating parts of using your benefits? | % of 17 |
+|-------------|--------|
+| Finding stores and restaurants | 70.59% |
+| Knowing what I can purchase | 29.41% |
+| Staying Enrolled | 11.76% |
+| Travel to stores and restaurants | 29.41% |
+| Budgeting | 35.29% |
+
+
+
+
 ### Eligibility Worker Survey
 
 ### In-person intercepts
