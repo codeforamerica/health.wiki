@@ -1,4 +1,4 @@
-![](https://www.dropbox.com/s/dwk8r1891nrhbr3/research_from_last_week.jpg?dl=0)
+![](https://cloud.githubusercontent.com/assets/2983464/6024846/106430aa-ab83-11e4-90fb-7063321e6e93.jpg)
 ## Goals
 
 
