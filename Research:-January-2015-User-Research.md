@@ -53,7 +53,7 @@ Our research efforts were relatively independent and idiosyncratic, and as a res
 
 - 8 of 17 users (47.06%) answered on mobile.
 - 12 of 17 users were in Southern California.
-- Our follow up (still in the field) is 
+- Our follow up (still in the field) is focused on further investigating the dominant use case people are reporting: searching for information on hot meals.
 
 
 | So what are you looking for today? | % of 17 |
