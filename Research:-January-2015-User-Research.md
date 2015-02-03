@@ -1,4 +1,4 @@
-![](https://files.slack.com/files-pri/T024F66L9-F03DS453E/research_from_last_week.jpg)
+![](https://www.dropbox.com/s/dwk8r1891nrhbr3/research_from_last_week.jpg?dl=0)
 ## Goals
 
 
