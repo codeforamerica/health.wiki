@@ -30,6 +30,8 @@ Our research efforts were relatively independent and idiosyncratic, and as a res
 
 ##### What was the most difficult or frustrating part of applying for or receiving your benefits?
 
+[Responses](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/14Am0UUXrl6jY4H9ZgOnPBwcO0axomLJtnVuvzcyAISk/edit?usp=drive_web)
+
 ##### On a scale of 1 to 5, how difficult or frustrating is it to use and manage your benefits?
 
 | # | 100.00% |
@@ -42,6 +44,7 @@ Our research efforts were relatively independent and idiosyncratic, and as a res
 
 ##### What is the most difficult or frustrating part of using and managing your benefits?
 
+[Responses](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/14Am0UUXrl6jY4H9ZgOnPBwcO0axomLJtnVuvzcyAISk/edit?usp=drive_web)
 
 ### EBTNM
 [Raw data](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1-nu-E-cTeQLPVm1jLyOmsOODgb_qVTHWRPKo1YnQCH0/edit#gid=1567370572)
