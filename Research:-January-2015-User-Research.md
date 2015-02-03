@@ -20,9 +20,25 @@ Our research efforts were relatively independent and idiosyncratic, and as a res
 
 ##### On a scale of 1 to 5, how difficult or frustrating was applying for and getting your benefits?
 
+| # | 100.00% |
+|---|---------|
+| 1 | 32.00% |
+| 2 | 28.00% |
+| 3 | 32.00% |
+| 4 | 4.00% |
+| 5 | 4.00% |
+
 ##### What was the most difficult or frustrating part of applying for or receiving your benefits?
 
 ##### On a scale of 1 to 5, how difficult or frustrating is it to use and manage your benefits?
+
+| # | 100.00% |
+|---|---------|
+| 1 | 70.83% |
+| 2 | 12.50% |
+| 3 | 16.67% |
+| 4 | 0.00% |
+| 5 | 0.00% |
 
 ##### What is the most difficult or frustrating part of using and managing your benefits?
 
