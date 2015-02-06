@@ -9,3 +9,4 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
 - Would you use this?
 - What would it take for you to start using this tomorrow?
 - Is this a base hit or home run?
+- Who else should I talk to about this? Personal intros plzzzz!
