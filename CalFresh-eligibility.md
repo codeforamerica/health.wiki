@@ -23,6 +23,10 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - or rent > income
 - or seasonal migrant worker
 
+**Sponsorship**
+- Gets messy and we shouldn't worry about it now
+- Basically you can either submit affidavit of support from sponsor or claim "indigence" if they won't/aren't giving you financial assistance/you aren't in contact with them. Lots of tricky interpersonal/cultural issues here.
+
 **Verifications**
 - ID for everyone in HH (birth cert, SSN card or #, license, student ID, LPR card, passport, greencard)
 - Income for last 30 days
