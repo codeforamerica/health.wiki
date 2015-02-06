@@ -1,6 +1,6 @@
 Notes from a Screening + Referral training from the SF Food Bank:
 
-BLUF on who is **not eligible**
+**Big groups that are not eligible**
 - Students (half time+, higher ed)
 - SSI recipients (CA is one of last states to still have this, bleh)
 - Undocumented immigrants
