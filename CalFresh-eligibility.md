@@ -4,7 +4,6 @@ BLUF on who is **not eligible**
 - Students (half time+, higher ed)
 - SSI recipients (CA is one of last states to still have this, bleh)
 - Undocumented immigrants
-- 
 
 **Expedited service**
 - <$150 monthly income AND <$100 assets
