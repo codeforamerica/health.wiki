@@ -5,6 +5,9 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - SSI recipients (CA is one of last states to still have this, bleh)
 - Undocumented immigrants
 
+**Income**
+- Cindy says, "you figure out gross, I'll figure out net"
+
 **Student exceptions**
 - Has kids 6 or younger = eligible
 - Works 50%+ time = eligible
