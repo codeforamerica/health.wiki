@@ -5,6 +5,16 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - SSI recipients (CA is one of last states to still have this, bleh)
 - Undocumented immigrants
 
+**Student exceptions**
+- Has kids 6 or younger = eligible
+- Works 50%+ time = eligible
+- Approved for federal work study = eligible
+
+**Elderly & Disabled**
+- All medical bills deducted
+- Eligible for hot meals
+- Only have to recertify every 2 years
+
 **Expedited service**
 - <$150 monthly income AND <$100 assets
 - or rent > income
@@ -29,3 +39,7 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - Anyone get SSI?
 - Anyone over 60 or disabled (questionable value IMO)
 - Anyone a student?
+
+**Stigma bustig Q&A**
+- Does not mean your kids will get drafted for military
+- 
