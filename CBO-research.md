@@ -12,7 +12,7 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
 - Who else should I talk to about this? Personal intros plzzzz!
 
 ## South of Market Family Resource Center (SOMACC)
-**BLUF:** SOMACC sees ~2k very low income clients in SOMA per year, helps ~100 families apply for services but has a pretty bad experience overall. Daisy is a true advocate and goes with clients to their HSA appointments. She laments, "I don't get how eligible people keep getting turned away." SOMACC is a perfect opportunity for Clean...
+**BLUF:** SOMACC sees ~2k very low income clients in SOMA per year, helps ~100 families apply for services but has a pretty bad experience overall. Daisy is a true advocate and goes with clients to their HSA appointments. She laments, "I don't get how eligible people keep getting turned away." IMO SOMACC (all the FRCs...) is a great opp for Clean...
 
 - Org
   - http://somacc.org/contact-us/
