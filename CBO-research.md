@@ -16,7 +16,7 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
 
 - Org
   - http://somacc.org/contact-us/
-  - 25 FRCs in SF basically funded by HSA: http://www.first5sf.org/frc. "First 5 San Francisco is the only public agency in San Francisco solely dedicated to the healthy development of children ages zero to five years." First 5 is a CA thing: http://www.ccfc.ca.gov/default.html
+  - 25 FRCs in SF basically funded by HSA: http://www.first5sf.org/frc/family-resource-center. "First 5 San Francisco is the only public agency in San Francisco solely dedicated to the healthy development of children ages zero to five years." First 5 is a CA thing: http://www.ccfc.ca.gov/default.html
   - HSA funds positions but sounds like otherwise basically 0 support
 - Clients
   - SOMACC is the smallest FRC. They serve ~2k clients a year.
