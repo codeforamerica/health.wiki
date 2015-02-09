@@ -3,7 +3,7 @@ Notes from a Screening + Referral training from the SF Food Bank:
 **Heuristic for who is eligible**
 - Low income (think <~2k/month for individual, <~3300 for fam of 3)
 - Live in SF
-- Citizen
+- Citizen/LPR
 - Not SSI, not student
 
 **Big groups that are not eligible**
