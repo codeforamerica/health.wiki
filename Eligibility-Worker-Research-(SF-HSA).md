@@ -1,4 +1,6 @@
-[Raw results](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1Gc7cf16n1lRB1ko1yRktxUifcNJZVTzODUE-LN43qz0/edit#gid=212362406)
+- [Raw results on Google Drive](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1Gc7cf16n1lRB1ko1yRktxUifcNJZVTzODUE-LN43qz0/edit#gid=212362406)
+
+- [Qualitative responses (in health-private)](https://github.com/codeforamerica/health-private/blob/master/ew_responses.md)
 
 | Count of About what share (%) of CalFresh applicants need to submit additional verification documents after their eligibility interview? | % of 19 |
 |----------------------|---------|
