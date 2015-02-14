@@ -42,12 +42,12 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - Fact that client doesn't have to go into office is huge
 
 ## Community Works West (CWW) / Women's Reentry Program
-**BLUF:** I met with an intensive case manager at CWW named Chloe. She has an awesome 'do whatever it takes' attitude and loved Clean. Not sure if her clients are the right target population but I think the drug felon legislation may change that. Chloe does her own personal CitizenOnboards just to understand how things work for her clients - she applied for an emergency shelter bed via 311 a couple months ago and learned it takes 30 days to get a call back. Eep.
+**BLUF:** I met with an intensive case manager at CWW named Chloe. She has an awesome 'do whatever it takes' attitude and has done her own personal CitizenOnboards just to understand how things work for her clients - she applied for an emergency shelter bed via 311 a couple months ago and learned it takes 30 days to get a call back. Eep.  Unclear if her clients are the right target population but I think the drug felon legislation may change that.
 
 - **Org**
   - [Community Works West](http://www.communityworkswest.org/index.php/about-us) is one of a handful of CBOs in this sheriff facility that's part of the [Women's Reentry Program](http://sfhomeless.wikia.com/wiki/Women%27s_Re-entry_Program)
   - Other orgs in the building: 5 keys charter school, next course, and SAGE just lost funding and moved out.
-- Services include intensive case management, food clothes, phones, food pantry, organic vegetables, hot meals through Food Runners (high regards!), anything for GED< parenting class, theater program, JobsNow (HSA thing), individual therapy through USF
+  - Services include intensive case management, food clothes, phones, food pantry, organic vegetables, hot meals through Food Runners (high regards!), anything for GED< parenting class, theater program, JobsNow (HSA thing), individual therapy through USF
 
 - **Clients**
   - Chloe has ~133 clients/year. The site serves ~30 people per day, but not sure about unduplicated numbers.
@@ -57,20 +57,17 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - 75% have phones
   - Lots of refers from court, probations, DV cases, 
   - Wednesday is biggest homeless pop day because Lava Mae comes out > clean clothes and stuff
-  - 
 - **Screening + app assistance**
   - No systematic screening for HSA/DPH programs
   - Basically does cold referrals to 1235 for everything
   - CALFRESH is access for a lot of things. The "CalFresh letter" Phone. Immigration stuff. Passport fee waivers.
-
 - **Clean**
-  - Chloe grabbed the phone out of my hand and went through the entire demo reading every single word aloud to herself. Was fun to watch :).
+  - Chloe grabbed the phone out of my hand and went through the entire demo reading every single word aloud to herself. Was fun to watch :)
   - "If I had this yesterday I would have done it during our meeting"
   - "No answer for sex. Fabulous!"
   - "Omg that's so fabulous. Love it!"
 - Issues  
   - Household will be confusing to her and her clients. Happened in our meeting to      
-  - "don't require slashes for date of birth"
+  - Hard to type slashes for DOB
   - Worried clients would be really scared by the references to sharing immigration data on the signature screen
   - 'choose a file' is awkward when we really mean 'take a photo'
-  - Some of her clients have email but no phone so Chloe
