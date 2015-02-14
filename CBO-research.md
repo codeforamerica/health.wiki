@@ -67,7 +67,7 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - "No answer for sex. Fabulous!"
   - "Omg that's so fabulous. Love it!"
 - Issues  
-  - Household will be confusing to her and her clients. Happened in our meeting to      
+  - Our household question/flow will be really confusing to her clients, who often share food with everyone even when they're effectively single and insecurely housed.
   - Hard to type slashes for DOB
   - Worried clients would be really scared by the references to sharing immigration data on the signature screen
   - 'choose a file' is awkward when we really mean 'take a photo'
