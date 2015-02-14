@@ -71,3 +71,37 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - Hard to type slashes for DOB
   - Worried clients would be really scared by the references to sharing immigration data on the signature screen
   - 'choose a file' is awkward when we really mean 'take a photo'
+
+## Every Day Connect (EDC)
+**BLUF:** EDC offers a targeted set of daily services for mostly homeless clients. Unclear how many clients would be interested/eligible for CalFresh because they've never advertised it, but Emily wanted to start a CalFresh app pilot right away to learn. I'm going back for a staff training on 2/25 to kick it off.
+
+- **Org/clients**
+  - Like PHC but a daily drop in center instead: http://www.projecthomelessconnect.org/get-help/every-day-connect/
+  - They have 4 resources specialists
+  - 1800 people in ~2 years
+  - ~30 dropping per day
+  - Slightly higher function than the event
+  - ~60% male
+  - ~70% literally homeless, ~30% precariously housed
+  - ~70% but lots of clients don't like to give out their phone # too much
+
+- **Services**
+  - Vision and dental are top
+  - ID - state has ID program for low income and they offer vouchers to reduce the cost.
+  - Lifeline - most applications work these days and it takes 7-10 days if you apply through the Android app.
+  - HandUp
+    - "The best thing we have to offer!"
+    - "I get to say yes"
+    - "Donors who will top everyone off"
+    - "Families love this thing"
+    - "People don't go into direct service to say no"
+  - Free voicemail via Google
+  - In the future hoping to a storefront location and colocate with some county services
+  - EDC only has one blackberry that they can use to text clients so they play "musical blackberry" and it's painful!
+
+- **Clean**
+  - Currently refer folks to 1440 and 1235 for county services
+  - For walk-ins they usually offer any services they can do in <~15 mins - otherwise they schedule appointments (but have 50% no shows)
+  - "I would start piloting it now"
+  - Emily would love to add CalFresh app to menu of services - unclear how many folks are interested/not enrolled because they've never asked or advertised.
+  - Pilot would be jsut as much to learn about interest as approval rate
