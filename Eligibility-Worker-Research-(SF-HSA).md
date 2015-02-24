@@ -17,13 +17,6 @@
 | 50% to 75% | 16% |
 | 75% or more | 73.5% |
 
-| About what share (%) of CalFresh applications you process end up getting approved? | % of 19 |
-|----------------------|---------|
-| 25% or less | 0% |
-| 25% to 50% | 10.5% |
-| 50% to 75% | 16% |
-| 75% or more | 73.5% |
-
 | In general, how often do CalFresh applicants NOT show up for scheduled interviews? | % of 19 |
 |----------------------|---------|
 | All the time—getting people to show up or call in for their interviews is a constant problem. | 10.5% |
