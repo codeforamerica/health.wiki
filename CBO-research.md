@@ -130,6 +130,7 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - Drop off a copy in person
   - Fax but they never use it
   - CC doesn't accept email
+  - BCW is a pain because you can't go back to submit additional verification docs after the initial application (the most important use case)
 - CC doesn't have a banked caseload so all cases have 1 assigned worker
 - High variance across workers
 - CC caseload is about ~35k cases, get ~3k applications per month (unclear if RRR is included)
