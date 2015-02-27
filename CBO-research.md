@@ -106,9 +106,8 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
   - Emily would love to add CalFresh app to menu of services - unclear how many folks are interested/not enrolled because they've never asked or advertised.
   - Pilot would be jsut as much to learn about interest as approval rate
 
-## Contra Costa Food Bank (CCFB - www.foodbankccs.org/)
+## Contra Costa Food Bank
 **BLUF:** CC FB wants to use Clean and have an awesome attitude: "Ever since we saw it we've been really excited to try it out and start making mistakes!"
-
 
 - Peeps: Caitlin Sly (program director) and Joel McClurg (CF outreach lead aka Liliana of CC)
 - How they do app assistance now
