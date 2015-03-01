@@ -139,3 +139,14 @@ From now on I'll try to get some info on every CBO I talk to and take notes here
 - Food Bank doesn't do ES cases (refers in person)
 - Use a receipt with carbon paper for FU
 - Wants robo calls for interview reminders and things
+
+## Rec and Park
+BLUF: They run a big scholarship program with income test of 200% FPL, so lots of potential overlap in clients. Staff constraints probably mean they can't do app assistance but they do scholarship application events so we/FB/HSA could tag along to do outreach + app assistance.
+
+- Only one person runs the scholarship program so she doesn't really have time to do any app assistance
+- They send out a monthly email to remind scholarship clients to reapply (once per year)
+- English > Spanish > Cantonese > Tagalog clients
+- They look at annual income so encourage folks to bring tax returns
+- $1.4 million in scholarships last year
+- They collect scholarship applications via office, fax, mail, and email
+- They do scholarship application events at local schools - this could be a great opportunity take in applications because parents are present with lots of verification information already.
