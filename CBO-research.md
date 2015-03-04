@@ -150,3 +150,17 @@ BLUF: They run a big scholarship program with income test of 200% FPL, so lots o
 - $1.4 million in scholarships last year
 - They collect scholarship applications via office, fax, mail, and email
 - They do scholarship application events at local schools - this could be a great opportunity take in applications because parents are present with lots of verification information already.
+
+## Compass Connecting Point (CCP)
+BLUF: CCP helps ~200 families at a time access emergency family shelters. Approx 95% of families are already on CalFresh (mostly through CalWORKS/GA).
+
+- CCP offers ONE service: Get families in emergency shelters. That involves lots of other things like managing a wait list, collecting housing data, enrolling folks in CalWORKS (a shelter requirement) but that's their core focus.
+- Large controversy recently about 'requiring' families to get CalWORKS in order to access shelters. "What if someone isn't eligible? What if they don't want to apply? What if they already got denied?" etc. etc.
+- They host a CalWORKS social worker ~2 days a week with very mixed experiences
+- They refer out for all other benefit stuff, with a focus on MediCal, Healthy SF, and GA
+- Big challenges
+  - General info about case - why did I get a sanction and what do I do next? 
+  - Inter County Transfer (ICT) is a big challenge because it takes ~45 days to happen and often clients lose their benefits in that period.
+- Who else should we talk to? (added both to outreach list)
+  - Ariba Juntos
+  - La Razza
