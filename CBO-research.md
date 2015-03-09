@@ -212,3 +212,9 @@ Experience with CalFresh
   - Don't have to have that experience.
   - FU info directly through clients
   - Word of mouth is important
+
+## Tenderloin Neighborhood Development Corporation (TNDC)
+- Had a chat with their program director (who has worked with Rahmin). She'll see if there's need/interest from CWs and report back.
+- TNDC runs ~30 buildings with ~3k tenants in SF
+- Has 40 case workers total
+- Lots of SSI, GA, etc.
