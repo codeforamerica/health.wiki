@@ -1,3 +1,4 @@
+## Summary
 Notes from a Screening + Referral training from the SF Food Bank:
 
 **Heuristic for who is eligible**
@@ -55,3 +56,27 @@ Notes from a Screening + Referral training from the SF Food Bank:
 **Stigma bustig Q&A**
 - Does not mean your kids will get drafted for military
 - Will not report to ICE (though frankly it sounds like SF has to maintain certain records and hand over to feds if they ever ask...)
+
+## FAQ
+
+### What counts as proof of residency? ID, utility bill, anything else common? (regs don't help...)
+Proof of residency can be third party verification (as is proof of identification) if that is all the client has, or anything else with someone’s name and current address—i.e. a letter that states that Jane Smith lives at Golden Gate park and you can call Larkin Street Youth to verify, a piece of mail, an expired ID (CA, SF, consular)
+ 
+### What can you self verify and in what situations?
+You are supposed to be able to self-verify **income, rent and utility expenses, childcare expenses, and proof that one is no longer using controlled substances** (http://www.dss.cahwnet.gov/ord/entres/getinfo/pdf/fsman03.pdf).
+
+- Income: HSA supposedly can use a database to get income information for people that are receiving paychecks, but don’t have current proof… however I’ve heard that database doesn’t have most current info so HSA may stop. Onus has always been on the client to provide paystubs/letter from employer if formally employed and “available,” generally (I’ve been told by clients and staff) EWs won’t use database unless client has already attempted several times to get paystubs, etc.
+- Income: for day laborers, people getting paid in cash, etc would just need a letter stating # hours worked and gross income for current month.
+- Rent and utilities: if it “makes sense,” don’t need receipt/letter ; this varies from unit to unit thought :/
+
+### In what circumstances can minors apply? Homeless? 
+There is technically no age to apply for CF benefits, however it’s up to the discretion of the EW/supervisor to report minors to CPS. I helped a 16 year old who had no contact with family and living in a shelter get benefits after she was denied 2 x in a row. If someone is legally emancipated + under 18 y/o, then would have to provide those documents.
+
+### Is there a fee to replace EBT card?
+No
+
+### Can DOCA/DAPA residents get CalFresh?
+No.
+
+### Are individuals eligible for CalFresh if their U/T visa is in process (but not yet approved)?
+Yes, as long as you can prove that you have started the process (lawyer letter, police report), you get benefits. If the process isn’t finished (stop working with police, withdraw application, etc), then benefits stop and might get over-issuance (have to pay CF back in $$)
