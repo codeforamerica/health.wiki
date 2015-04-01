@@ -24,6 +24,12 @@ Notes from a Screening + Referral training from the SF Food Bank:
 **Income**
 - Gross 200% FPL, net 100% FPL
 - Cindy says, "you figure out gross, I'll figure out net"
+- Major deductions for net income (see http://www.calfresh.ca.gov/Pg841.htm#inc)
+  - 20% earned
+  - Up to ~$500 in rent
+  - Standard deduction of $155 for household 1-3
+  - Utilities
+  - Child care (dependent care, really)
 
 **Student exceptions**
 - Has kids 6 or younger = eligible
