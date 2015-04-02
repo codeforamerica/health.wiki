@@ -50,18 +50,21 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - Gets messy and we should support case-by-case advocacy here via Food Bank referrals or something.
 - Basically you can either submit affidavit of support from sponsor or claim "indigence" if they won't/aren't giving you financial assistance/you aren't in contact with them. Lots of tricky interpersonal/cultural issues here.
 
-**Verifications**
+**Stigma bustig Q&A**
+- Does not mean your kids will get drafted for military
+- Will not report to ICE (though frankly it sounds like SF has to maintain certain records and hand over to feds if they ever ask...)
+
+##Verifications
 - ID for everyone in HH (birth cert, SSN card or #, license, student ID, LPR card, passport, greencard)
+  - Jail bracelets can count as ID in SF
 - Income for last 30 days
+- Residency
+  - Jail bracelets cannot count as residency in SF
 - Expenses
   - Rent receipts (not for asset test, but to increase benefit allotment)
   - Child care expenses
   - Medical bills for elderly + disabled
 - See the Food Stamp calculator: http://foodstampguide.org/2013/10/25/updated-calfresh-calculator-is-here/
-
-**Stigma bustig Q&A**
-- Does not mean your kids will get drafted for military
-- Will not report to ICE (though frankly it sounds like SF has to maintain certain records and hand over to feds if they ever ask...)
 
 ## FAQ
 
