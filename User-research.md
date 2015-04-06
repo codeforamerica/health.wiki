@@ -1,5 +1,22 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
+## 2015.02.17 Liliana at WIC
+- Observed Liliana take 1 scheduled CalFresh app at a WIC clinic. Client had already been screened + scheduled by Cindy.
+- Stickers for kids is a big deal
+- Client
+  - Fam of 4, receiving WIC + MC already
+  - Husband doesn't want to be on case because doesn't want to involve sponsor
+  - Do not need sponsor info between 3-5 years in the country
+  - Expected income is confusing! Husband didn't work March but started a job April 1 with inconsistent income. 
+  - Client was paying rent last 2 months from tax refundUnclear if EW will approve or pend case until he gets his first pay stub.
+- Clean on an iPhone because tablet was sucky
+  - ER: Confirm phone #. P(approval) drops huge if there's a typo here (https://github.com/codeforamerica/clean/issues/472)
+  - "Do you prefer phone contact?" As if only one gets selected
+  - Client had 1 stroller, 1 crying kid in her arms, + wad of utilities/paperwork while 'signing' application by typing her name
+  - "HSA will call you in about two weeks"
+  - Email workaround is broken for iPhones because (1) you can't add attachments from within email and (2) Mail app won't let you attach more than 5 images to an email.
+  - "Are sideways photos okay? I don't know how HSA can/will manipulate the docs..."
+
 ## 2015.02.17 Lisa at MEDA
 - Clients are screened during tax prep, she queries a list and cold calls them to invite them to come in and apply for benefits
 - She does app assistance for CalFresh, Healthy SF, PG&E, Lifeline
