@@ -1,5 +1,23 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
+## 2015.02.25 User from GetCalFresh.com ad test
+Phone call from someone who clicked on an ad and filled out our survey > benefitscal.org
+
+How did you hear about CalFresh?
+- Everyone growing up. Everyone just kinda knows
+- Didn't know 'CalFresh'...was confused and it made it harder to find
+
+Application process
+- Started with Google
+- Has tried multiple times at C4yourself.com and it's been down every time: "The website may have moved address. The website may be down for maintenance"
+- Tried other websites but it said "not available in X County'
+- Has not tried to apply in person because he usually just has a couple hours free at night after work (full time)
+- "It's insane" but also VERY low expectations because "It's California and it's government."
+- Getting frustrated. "At this point I'm about to give up. I'll probably try a couple more times."
+
+If you could change one thing about the process what would it be?
+- Make sure the website works.
+
 ## 2015.02.17 Liliana at WIC
 - Observed Liliana take 1 scheduled CalFresh app at a WIC clinic. Client had already been screened + scheduled by Cindy.
 - Stickers for kids is a big deal
