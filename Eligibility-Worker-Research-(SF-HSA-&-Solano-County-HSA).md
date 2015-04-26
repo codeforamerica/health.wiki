@@ -2,6 +2,8 @@
 
 - [Qualitative responses (in health-private)](https://github.com/codeforamerica/health-private/blob/master/ew_responses.md)
 
+#### San Francisco HSA
+
 | Count of About what share (%) of CalFresh applicants need to submit additional verification documents after their eligibility interview? | % of 19 |
 |----------------------|---------|
 | 25% or less | 32% |
@@ -24,3 +26,12 @@
 | Not often—some people miss their interviews. | 47% |
 | Rarely—almost everyone shows up or calls in.| .5% |
 | blank | 10.5% |
+
+#### Solano County HSA
+
+| How difficult is it to  successfully schedule a CalFresh eligibility interview with clients who do NOT apply in person? | % of 21 |
+|----------------------|---------|
+| Difficult | 19.05% |
+| Not difficult | 28.57% |
+| Somewhat difficult | 47.62% |
+| Very difficult | 4.76% |
