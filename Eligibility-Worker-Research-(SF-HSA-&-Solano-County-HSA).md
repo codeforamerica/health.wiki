@@ -1,6 +1,6 @@
-- [Raw results on Google Drive](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1Gc7cf16n1lRB1ko1yRktxUifcNJZVTzODUE-LN43qz0/edit#gid=212362406)
+- [Raw results on Google Drive](https://docs.google.com/a/codeforamerica.org/spreadsheets/d/1hyiLCz6lx3Exce9FJubpaYI-xGlfUWKr4qdm1bhJxO4/edit#gid=1848919017)
 
-- [Qualitative responses (in health-private)](https://github.com/codeforamerica/health-private/blob/master/ew_responses.md)
+- Qualitative responses in health-private, for [San Francisco](https://github.com/codeforamerica/health-private/blob/master/ew_responses.md) and [Solano](https://github.com/codeforamerica/health-private/blob/master/ew_responses_Solano.md)
 
 #### San Francisco HSA
 
