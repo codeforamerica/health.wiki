@@ -8,7 +8,7 @@ Welcome to the health wiki!
 - [CAFP Peer to Peer](https://docs.google.com/a/codeforamerica.org/presentation/d/1DqmP5TUBhWts9BZ4sJSUji1pZphjLPJh8Uk5pm6oLIE/edit#slide=id.g75895e5e3_256)
 - codeforamerica.github.io/health/presentations/benefitassist
 - codeforamerica.github.io/health/presentations/cwda
-- [What Has Become the Status Quo (April 2015)](https://docs.google.com/a/codeforamerica.org/presentation/d/1bC01OYKLVIXGYbAg9oS-CY1rHqY0D2ME0In7XqK1kkY/edit?usp=drive_web)
+- [What Has Become the Status Quo Presentation (April 2015)](https://docs.google.com/a/codeforamerica.org/presentation/d/1bC01OYKLVIXGYbAg9oS-CY1rHqY0D2ME0In7XqK1kkY/edit?usp=drive_web) and [the written script](https://docs.google.com/a/codeforamerica.org/document/d/1UGc9SRfX_4FLv8v5zirSAjtNEKaRom8fD9sSnom4ckw/edit)
 
 ## Glossary
 
