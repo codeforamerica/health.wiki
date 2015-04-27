@@ -1,13 +1,13 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
-## 2015.02.25 User from GetCalFresh.com ad test
+## 2015.04.25 User from GetCalFresh.com ad test
 Phone call from someone who clicked on an ad and filled out our survey > benefitscal.org
 
-How did you hear about CalFresh?
+##### How did you hear about CalFresh?
 - Everyone growing up. Everyone just kinda knows
 - Didn't know 'CalFresh'...was confused and it made it harder to find
 
-Application process
+##### Application process
 - Started with Google
 - Has tried multiple times at C4yourself.com and it's been down every time: "The website may have moved address. The website may be down for maintenance"
 - Tried other websites but it said "not available in X County'
@@ -15,8 +15,22 @@ Application process
 - "It's insane" but also VERY low expectations because "It's California and it's government."
 - Getting frustrated. "At this point I'm about to give up. I'll probably try a couple more times."
 
-If you could change one thing about the process what would it be?
+##### If you could change one thing about the process what would it be?
 - Make sure the website works.
+
+## 2015.04.26 User from GetCalFresh.com ad test
+
+##### How did you hear about CalFresh?
+- Was doing his income taxes online, and it was suggested by the software.
+- In February, job was lost. Been looking for help since. Has tried to apply online a number of times, including sites "straight from the government".
+
+##### Application process
+- "Im not much of an internet person (mid-40s), I'd prefer print something out or talk to a real person on the phone" 
+- Not sure if he ever successfully applied. Never got a call "not that I remember, but I'm bad about picking up my phone".
+- "I care about getting it, but I'm not 100% motivated"
+- Doesn't remember exactly what happened, but was either taken to another page where he was asked to sign up for something, or had an ad served to him that led him elsewhere. Concerned about "cookies".
+- "It wasn't straightforward".
+- Got first smartphone about six months ago. 
 
 ## 2015.02.17 Liliana at WIC
 - Observed Liliana take 1 scheduled CalFresh app at a WIC clinic. Client had already been screened + scheduled by Cindy.
