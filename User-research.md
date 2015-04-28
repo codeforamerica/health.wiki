@@ -2,7 +2,30 @@
 
 ## 2015.04.28 User from GetCalFresh.com ad test
 
-[Click here to see notes in private repo (contains some potentially-sensitive information)](https://github.com/codeforamerica/health-private/wiki/Client-Interviews#20150428-user-from-getcalfreshcom-ad-test)
+[Below version redacts some personally-sensitive info; for full info click here](https://github.com/codeforamerica/health-private/wiki/Client-Interviews#20150428-user-from-getcalfreshcom-ad-test)
+
+##### Background:
+
+Has had the benefit on and off a couple of times, first time it was through other assistance (see private doc for more) in another state; second time (presumably CA? but not sure) applied online.
+
+Originally got into the program (other state) with help from others who applied on her behalf because the offices were too far away from her.
+
+##### Why apply now?
+
+Received something in the mail asking for proof of work or school. She talked to someone on the phone and they said she had to submit these and that she'd get another letter with more info, but before she even got the letter, she got another letter saying she was terminated and they had stopped the benefits.
+
+##### Online application
+
+Used LEADER (LA); she did not finish the application. "The online application was sooo long and I just don't have the time."
+
+##### What she'd change
+
+Every question (on LEADER) she had to say "no it's just me it's just me it's just me" (she does not have household members.) "If I could just click it's just for me [that would be better.] It's online, it should be easy."
+
+##### Anything I should know
+
+She wishes termination wasn't so fast – talked to someone and said she had to submit stuff, but before she even got the letter, it said she was terminated.
+
 
 ## 2015.04.25 User from GetCalFresh.com ad test
 Phone call from someone who clicked on an ad and filled out our survey > benefitscal.org
