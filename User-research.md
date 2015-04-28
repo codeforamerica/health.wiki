@@ -1,6 +1,25 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
 ## 2015.04.28 User from GetCalFresh.com ad test
+- Los Angeles area code
+- "May I ask who is calling", us, "Yes, this is her"
+- Have a few minutes to talk: "Yes I do"
+- Were you able to finish the application process
+- "Its going good"
+- "Online"
+- "Wellllll I found it pretty decent"
+- "I was going to through online, because I the kinda person that likes to know these things. I go through everything online"
+- How did you know to look for it online?
+- "I was going through the website on my school; then I get sent to a whole nother website, then I found your website"
+- You were able to finish the official los angeles website "yes"
+- Her own laptop, an HP
+- "Usually the next step is that someone from the CalFresh office will call you  on the phone, has that happened yet"
+- No
+- Hopefully that will happen soon: "Ok"
+- Confusing? "I didn't find anything to be confusing honestly"
+- "You caught me off guard, I was doing my homework. OMG who is calling. I have family in San Francisco"
+- Regarding Amazon gift code: "No, thats fine, thank you though"
+## 2015.04.28 User from GetCalFresh.com ad test
 
 [Below version redacts some personally-sensitive info; for full info click here](https://github.com/codeforamerica/health-private/wiki/Client-Interviews#20150428-user-from-getcalfreshcom-ad-test)
 
