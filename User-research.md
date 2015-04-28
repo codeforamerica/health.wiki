@@ -1,5 +1,9 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
+## 2015.04.28 User from GetCalFresh.com ad test
+
+[Click here to see notes in private repo (contains some potentially-sensitive information)](https://github.com/codeforamerica/health-private/wiki/Client-Interviews#20150428-user-from-getcalfreshcom-ad-test)
+
 ## 2015.04.25 User from GetCalFresh.com ad test
 Phone call from someone who clicked on an ad and filled out our survey > benefitscal.org
 
