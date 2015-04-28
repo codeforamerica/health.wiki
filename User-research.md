@@ -1,6 +1,20 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
 ## 2015.04.28 User from GetCalFresh.com ad test
+- Angela applied online in LA County.
+- “just got my card yesterday"
+- She had questions right off the bat, "glad you called..."
+- Had questions about what benefits were currently on her card - "Is this April and May or just April? Just my emergency funds?" Said she would call case worker later. "Just don't want to spend it all and it's not clear."
+- Got card in the mail, never got PIN, had to call to reset PIN
+“I was able to get through it all right. In the end it could be confusing to some people because you get a PIN for one thing but it’s not for another set of things"
+- Confusing: Got medicaid card but in the system it said she wad denied. Unclear if she has Medicaid or not.
+- Confusing: Balance amount is confusing about what funds are what. For example, it says 'cash aid' but you have to know that means CalWORKS money.
+- The CalFresh office never called her. Rather she got an appointment letter in the mail but it didn't say who would call who. So to be safe Angelca called her worker at the appointment time "just to be safe."
+- Approved on the 16th and got card on the 27th
+- First time using benefits < this is a user getting onboarded for the first time.
+- Said YES to Amazon gift code via email
+
+## 2015.04.28 User from GetCalFresh.com ad test
 
 ##### Background
 - Los Angeles 
