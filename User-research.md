@@ -1,14 +1,18 @@
 (1) Get users, (2) talk to them, (3) make things better. Notes on #2 live here. This is like https://github.com/codeforamerica/health/wiki/CBO-research but for specific users.
 
 ## 2015.04.28 User from GetCalFresh.com ad test
+
 ##### Background
 - Los Angeles 
 - Student
+
 ##### Why apply now?
 - We didn't ask directly, but she found information through her school's website. She did conduct research and completed the application on her own laptop (an HP).
+
 ##### Online application
 - She reported navigating through a few different referral sites, and ultimately completing the application via Leader, without much confusion or hardship.
 - She has not yet received a phone interview yet :/
+
 ##### What she'd change
 - She was pretty sanguine about the experience
 - She was a little caught off guard about the cold call :)
