@@ -15,14 +15,27 @@ Notes from a Screening + Referral training from the SF Food Bank:
 **Conversational screening flow**
 - Live in SF?
 - Household? (probe a bit)
-- What's monthly gross income? (probe on if anyone has jobs, part time, paid in cash, cash benefits, etc.)
+- Is anyone working? (Probe on jobs/part time/paid in cash, etc) > figure out monthly gross earned income?
+- Any other money coming in? Probe to get monthly gross unearned
 - Citizens?
 - Anyone get SSI?
 - Anyone over 60 or disabled (questionable value IMO)
 - Anyone a student?
 
+**Defining a household**
+- Anyone who buys/cooks food together
+- In general can choose your own "household" 
+- Couple *must* apply together if they're married and living together
+- Parent/kids *must* apply together if child is <22 and living with parent
+- Any emancipated youth can apply on their own
+- SSI members literally disappear. Ignore them completely.
+- Mixed status HH - must include and prorate their income
+
 **Income**
 - Gross 200% FPL, net 100% FPL
+- Two deductions for gross
+  - 40% self employed earned
+  - All court ordered support (is that right?)
 - Cindy says, "you figure out gross, I'll figure out net"
 - Major deductions for net income (see http://www.calfresh.ca.gov/Pg841.htm#inc)
   - 20% earned
@@ -55,6 +68,7 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - Will not report to ICE (though frankly it sounds like SF has to maintain certain records and hand over to feds if they ever ask...)
 
 ##Verifications
+- General rule: County must accept the "best verification you can offer." Francesca: "I work to make sure the county knows this is the best they can get."
 - ID for everyone in HH (birth cert, SSN card or #, license, student ID, LPR card, passport, greencard)
   - Jail bracelets can count as ID in SF
 - Income for last 30 days
@@ -67,6 +81,10 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - See the Food Stamp calculator: http://foodstampguide.org/2013/10/25/updated-calfresh-calculator-is-here/
 
 ## FAQ
+
+### Change reporting
+- Report all income reduction changes because it will increase allotment
+- Only report income changes if you go above 130% FPL
 
 ### What counts as proof of residency? ID, utility bill, anything else common? (regs don't help...)
 Proof of residency can be third party verification (as is proof of identification) if that is all the client has, or anything else with someone’s name and current address—i.e. a letter that states that Jane Smith lives at Golden Gate park and you can call Larkin Street Youth to verify, a piece of mail, an expired ID (CA, SF, consular)
