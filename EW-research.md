@@ -1,0 +1,15 @@
+## 2015.5.8 EW Sam
+- Outbound BCW unit at SF
+- "you don't even know"
+- Every BCW is 26 pages and the first thing they do is print it out (only to rescan it again later)
+- "Whatever you do please do not take photos of documents" because they lose quality on printing/re-scanning. Need to research this https://github.com/codeforamerica/clean/issues/539
+- Missing voter reg. EWs are supposed to ask during interview but often don't. These cases would fail QC.
+- "What makes a good application?"
+  - Identity. Can be very flexible but lots of EWs don't know. Does **not** need to be a photo ID. Pay stub counts.
+  - Income
+  - Expenses
+- Overall Clean cases have been "okay", "fine"
+- Policy: If expenses "make sense" they do not have to verify. For example if income is 1k and rent is 500, they won't ask for rent receipt.
+- Interview times are VERY variable. From 5-10 mins for a HH=1 income=0 case to ~45 mins for a larger family.
+- SSI they already know so do not always ask during interview
+- They ask about student if between 18-49 YO
