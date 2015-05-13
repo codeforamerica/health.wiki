@@ -54,6 +54,20 @@ Notes from a Screening + Referral training from the SF Food Bank:
 - Eligible for hot meals
 - Only have to recertify every 2 years
 
+**"SSx" income**
+
+- **Not eligible**: SSI/SSP recipients
+> SSI is a federal income supplement funded by general tax revenue. It pays benefits to:
+>  - Disabled adults and children who have limited income and resources.
+>  - People age 65 and older who have limited income and resources.
+
+- **Potentially eligible**: recipients of:
+  - SS (Social Security Retirement Income)
+  - SSDI (Social Security Disability Insurance)
+  - SDI (State Disability Insurance)
+
+Reference from CDSS: http://www.cdss.ca.gov/calfreshoutreach/res/Toolkit/QuickReference/RegulationQuickReference_G_AllAbouttheSs.pdf
+
 **Expedited service**
 - <$150 monthly income AND <$100 assets
 - or rent > income
